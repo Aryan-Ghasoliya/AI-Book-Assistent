@@ -1,0 +1,5 @@
+rule  based code 
+it will always ensure profit should happen even if low 
+NumPy is uses for operations and image array handling
+
+
